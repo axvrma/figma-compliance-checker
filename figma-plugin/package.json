@@ -2,6 +2,8 @@
   "name": "design-compliance-checker",
   "version": "1.0.0",
   "description": "Figma plugin to verify designs against design guidelines",
+  "license": "Apache-2.0",
+  "author": "Abhishek Verma (https://axvrma.com)",
   "main": "dist/main.js",
   "scripts": {
     "build": "esbuild src/main.ts --bundle --outfile=dist/main.js --target=es6 && esbuild src/ui/index.tsx --bundle --outfile=dist/ui.tmp.js --target=es6 --loader:.tsx=tsx && node scripts/inline-html.js",
