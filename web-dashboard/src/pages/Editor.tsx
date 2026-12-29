@@ -38,7 +38,7 @@ function Editor() {
     }
 
     const stored = localStorage.getItem(STORAGE_KEY);
-    let guidelines: DesignGuidelines[] = stored ? JSON.parse(stored) : [];
+    const guidelines: DesignGuidelines[] = stored ? JSON.parse(stored) : [];
 
     const guidelineToSave = {
       ...guideline,
